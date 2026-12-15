@@ -85,4 +85,4 @@ Football Manager 26 and Transfermarkt informed player value comparisons. Capolog
 
 **BobZ96** · Powered by FL ModStudio
 [FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues) — Matozanato and contributors · [Sider](https://mapote.com/doc/sider7/) — Juce
-[Credits](CREDITS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [LICENSE](LICENSE) · [MIT](LICENSE-MIT)
+[Credits](CREDITS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [LICENSE](LICENSE) · [MIT](LICENSE-MIT) · [Contribute](CONTRIBUTING.md)

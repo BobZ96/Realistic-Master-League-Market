@@ -85,4 +85,4 @@ Football Manager 26 y Transfermarkt sirvieron para comparar valores de mercado. 
 
 **BobZ96** · Powered by FL ModStudio
 [FL Mod Studio](https://github.com/Matozanato/FootballLife-new-leagues) — Matozanato y colaboradores · [Sider](https://mapote.com/doc/sider7/) — Juce
-[Créditos](CREDITS.md) · [Avisos de terceros](THIRD_PARTY_NOTICES.md) · [LICENSE](LICENSE) · [MIT](LICENSE-MIT)
+[Créditos](CREDITS.md) · [Avisos de terceros](THIRD_PARTY_NOTICES.md) · [LICENSE](LICENSE) · [MIT](LICENSE-MIT) · [Cómo contribuir](CONTRIBUTING.md)
