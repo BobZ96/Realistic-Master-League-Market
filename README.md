@@ -65,7 +65,7 @@ flowchart TD
 
 ## MegaPack CONMEBOL
 
-The market grew out of [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion) and the challenge of building careers across **478 competitions and 7,494 clubs**. Those figures describe the MegaPack. This repository contains code and fictional examples. Check the official community for package availability and download announcements.
+The market grew out of [BobZ Expansion](https://github.com/BobZ96/BobZ-Expansion). The full world has **7,494 clubs**. BobZ MegaPack CONMEBOL contributes **2,593** across ten countries. The other **4,901** come from **[Matozanato](https://github.com/Matozanato) and his GigaPack**.
 
 **[ Downloads and community → FL Mod Studio Discord](https://discord.gg/StQqtk3G3M)**
 
