@@ -12,6 +12,8 @@
 
 [Sistemas](#systems)　·　[Para jugadores](#play)　·　[MegaPack CONMEBOL](#megapack)　·　[Para desarrolladores](#dev)
 
+[Probar el valor de mercado y la elección de entrenadores sin abrir el juego](VALIDATION.md)
+
 </div>
 
 A tu goleador le queda un año de contrato. Llega una oferta de un club con más recursos. Puedes retenerlo para luchar por el título, subirle el sueldo o venderlo para fichar a dos jóvenes. Su reemplazo quizá cueste menos, pero podría exigir más minutos de los que puedes ofrecerle.

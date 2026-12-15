@@ -12,6 +12,8 @@
 
 [Systems](#systems)　·　[For players](#play)　·　[MegaPack CONMEBOL](#megapack)　·　[For developers](#dev)
 
+[Test valuation and coaching decisions offline](VALIDATION.md)
+
 </div>
 
 Your top scorer has a year left on his contract. A richer club makes an offer. You could keep him for a title run, give him a raise or sell now and fund two younger signings. His replacement might cost less but expect more minutes than you can offer.

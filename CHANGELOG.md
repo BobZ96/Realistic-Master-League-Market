@@ -1,5 +1,7 @@
 # Changelog
 
+Added an [offline lab](VALIDATION.md) for recipe validation, valuation, monthly changes and coaching decisions. No runtime changes.
+
 ## Documentation update
 
 Separated the player guide, installation steps, configuration reference and engineering notes. No changes to module code, executable support or balance.
