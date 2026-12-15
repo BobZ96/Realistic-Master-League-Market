@@ -89,3 +89,5 @@ The league array is in finishing order. The strongest club finishes fourth inste
 ## 3. Decide what remains unverified
 
 A green run establishes arithmetic and policy behavior on these inputs. It cannot establish recruitment frequency, player acceptance, budget settlement, persistence or multi-season solvency. For a controlled follow-up, keep the same league and change one input per trial. Record the seed, candidate count, proposed moves, rejected moves and completed appointments separately. Compare the [known limitations](docs/KNOWN_ISSUES.md) before interpreting results. Keep private career files and research tables outside the repository.
+
+[Club finance lab](FINANCE_LAB.md) covers ten assertions against the economy source.

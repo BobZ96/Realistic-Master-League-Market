@@ -12,7 +12,7 @@
 
 [Sistemas](#systems)　·　[Para jugadores](#play)　·　[MegaPack CONMEBOL](#megapack)　·　[Para desarrolladores](#dev)
 
-[Probar el valor de mercado y la elección de entrenadores sin abrir el juego](VALIDATION.md)
+[Probar el valor de mercado y la elección de entrenadores sin abrir el juego](VALIDATION.md) · [Probar las finanzas de los clubes](FINANCE_LAB.md)
 
 </div>
 

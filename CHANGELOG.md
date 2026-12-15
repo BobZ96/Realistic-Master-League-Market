@@ -12,3 +12,5 @@ Published six C modules, four Lua loaders, the local build script and synthetic 
 
 
 [Market home](README.md) · [Architecture](docs/ARCHITECTURE.md) · [Known issues](docs/KNOWN_ISSUES.md)
+
+Added the [club finance lab](FINANCE_LAB.md) and corrected the scope of the broadcast multiplier.

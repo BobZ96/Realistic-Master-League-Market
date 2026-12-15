@@ -12,7 +12,7 @@
 
 [Systems](#systems)　·　[For players](#play)　·　[MegaPack CONMEBOL](#megapack)　·　[For developers](#dev)
 
-[Test valuation and coaching decisions offline](VALIDATION.md)
+[Test valuation and coaching decisions offline](VALIDATION.md) · [Test club finances](FINANCE_LAB.md)
 
 </div>
 

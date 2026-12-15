@@ -2,7 +2,7 @@
 
 ## Reproduce the offline exercise
 
-With Python 3.10+ run `python -I -B check_example.py` from this directory. The checker accepts the two synthetic divisions and their cup and rejects duplicate identifiers, dangling references, out-of-range ratios and unsupported keys. To extend the exercise, add a division with a fresh positive regulation key and point the cup at it. Removing that division should fail validation.
+With Python 3.10+ run `python -I -B check_example.py` from the repository root. The checker accepts the two synthetic divisions and their cup and rejects duplicate identifiers, dangling references, out-of-range ratios and unsupported keys. To extend the exercise, add a division with a fresh positive regulation key and point the cup at it. Removing that division should fail validation.
 
 | Directive | Arguments | Meaning |
 |---|---|---|
